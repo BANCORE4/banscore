@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cart - Banscore</title>
+  <link rel="stylesheet" href="cart.css">
+</head>
+<body class="body">
+
+<h2 style="text-align:center; color:aqua;">Your Cart 🛒</h2>
+
+<div id="cartContainer"></div>
+
+<h3 id="totalPrice" style="text-align:center;"></h3>
+
+<!-- CHECKOUT FORM -->
+<div class="checkout-form">
+
+  <h3>Checkout Details</h3>
+
+  <input type="text" id="name" placeholder="Your Name">
+  <input type="email" id="email" placeholder="Your Email">
+  <input type="text" id="phone" placeholder="Your Phone Number">
+
+  <button onclick="checkout()">Send Order on WhatsApp</button>
+
+</div>
+<a href="index.html" class="back-btn">← Go Back Home</a>
+<script src="cart.js"></script>
+</body>
+</html>

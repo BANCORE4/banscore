@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Banscore - Premium Store</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <h1 class="logo">BANSCORE</h1>
+</div>
+
+<!-- NAVIGATION -->
+<nav class="navbar">
+
+  <div class="logo">BAN<span>SCORE</span></div>
+
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="products.html">Shop</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="login.html">Admin</a></li>
+    <li><a href="cart.html">🛒</a></li>
+  </ul>
+
+</nav>
+
+<!-- SEARCH BAR -->
+<div class="search-box">
+  <input type="text" id="searchInput" placeholder="Search products...">
+</div>
+
+<!-- HERO BANNER -->
+<section class="hero">
+  <h1>Premium Phone Accessories That Upgrade Your Lifestyle</h1>
+  <p>High quality. Fast delivery. Trusted store.</p>
+  <button onclick="location.href='products.html'">Shop Now</button>
+</section>
+
+<!-- TRUST BADGES -->
+<section class="trust">
+  <div>🚚 Free Shipping</div>
+  <div>🔒 Secure Checkout</div>
+  <div>💰 Money Back Guarantee</div>
+</section>
+
+<!-- TOP DEALS -->
+<section class="products">
+  <h2>🔥 HOT PRODUCT</h2>
+  <div id="topDealsContainer"></div>
+</section>
+
+
+<!-- TESTIMONIALS -->
+<section class="reviews">
+
+  <h2>What Customers Say</h2>
+
+  <div class="review-container" id="reviewContainer"></div>
+
+  <div class="review-form">
+    <h3>Leave a Review</h3>
+
+    <input type="text" id="reviewName" placeholder="Your name">
+    <textarea id="reviewText" placeholder="Your review"></textarea>
+
+    <button onclick="submitReview()">Submit Review</button>
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Banscore Store</p>
+  <p>Email: banscore6@gmail.com</p
+
+<!-- WHATSAPP FLOAT -->
+<a class="whatsapp" href="https://wa.me/2347058490598" target="_blank">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+</a>
+<script src="script.js"></script>
+</body>
+</html>
+<div id="cartMessage">✅ Added to cart</div>

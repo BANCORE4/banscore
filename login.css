@@ -1,0 +1,72 @@
+/* =========================
+   LOGIN PAGE STYLE
+========================= */
+
+body {
+  background: #050b1f;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+.login-box {
+  width: 80%;
+  max-width: 350px;
+  margin: 80px auto;
+  padding: 25px;
+  background: #0b1430;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,255,255,0.1);
+  text-align: center;
+  
+}
+
+.login-box h2 {
+  color: aqua;
+  margin-bottom: 15px;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 8px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  background: white;
+  color: black;
+  text-align: center;
+  align-items: center;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 12px;
+  background: aqua;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  
+}
+
+.login-box button:hover {
+  transform: scale(1.05);
+}
+
+/* MESSAGE */
+#msg {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+
+.back-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 15px;
+  background: aqua;
+  color: black;
+  text-decoration: none;
+  border-radius: 8px;
+}

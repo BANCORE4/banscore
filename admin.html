@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+<h2 style="text-align:center; color:aqua;">Admin Dashboard</h2>
+
+<div class="admin-box">
+
+  <input id="name" placeholder="Product Name">
+  <input id="price" placeholder="Price">
+  <input id="desc" placeholder="Description">
+
+  <!-- ✅ CATEGORY -->
+  <select id="category">
+    <option>Phone Pouch</option>
+    <option>Phone Chargers</option>
+    <option>Headphones & Earpods</option>
+    <option>Smart Watch</option>
+    <option>Phone Cooler</option>
+    <option>Phone Controller</option>
+  </select>
+
+  <input type="file" id="productImage" accept="image/*">
+
+  <select id="condition">
+    <option>New</option>
+    <option>Old</option>
+  </select>
+
+  <label>
+    <input type="checkbox" id="topDeal"> Add to Top Deals
+  </label>
+
+  <button onclick="addProduct()">Add Product</button>
+
+</div>
+
+<h3 style="text-align:center; margin-top:30px; color:white;">
+  Products List
+</h3>
+
+<div id="adminList" class="admin-list"></div>
+
+<script src="admin.js"></script>
+</body>
+</html>
